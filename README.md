@@ -1,1 +1,2 @@
 I am using the CDC PLACES: Local Data for Better Health, County Data, 2025 release. The dataset contains model-based estimates of adult health behaviors and outcomes. Each raw row represents one health measure for a location and prevalence type, rather than an individual person.
+Source for the Data set CDC https://data.cdc.gov/500-Cities-Places/PLACES-Local-Data-for-Better-Health-County-Data-20/swc5-untb/about_data

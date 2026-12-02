@@ -61,4 +61,4 @@ The analysis uses county-level estimates from a single observation year. Socioec
 
 ## Acknowledgments
 
-The dataset was provided by the Centers for Disease Control and Prevention (CDC). ChatGPT was used to assist with code organization, visualization development, and project preparation.
+The dataset was provided by the Centers for Disease Control and Prevention (CDC). ChatGPT was used to assist with graph selection , color selection and reviewing the final code
